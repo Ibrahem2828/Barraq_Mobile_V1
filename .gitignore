@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+!.env.test.template
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.sqlite3
+*.sqlite3-journal
+db.sqlite3
+
+# Node / frontend
+node_modules/
+.next/
+.expo/
+.expo-export-check/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Audit caches & isolated runtime (too heavy / not baseline)
+/Audit/
+/Audit Report/Isolated-Verification-Env/
+/tasks/
